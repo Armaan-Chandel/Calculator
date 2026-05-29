@@ -1,0 +1,119 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #1e1e2f, #111119);
+    color: #fff;
+}
+
+.calculator-container {
+    width: 360px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 24px;
+    padding: 24px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(10px);
+}
+
+/* Screen Styling */
+.calculator-screen {
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 16px;
+    padding: 20px;
+    margin-bottom: 24px;
+    text-align: right;
+    word-wrap: break-word;
+    word-break: break-all;
+    height: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.previous-operand {
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 1.1rem;
+    min-height: 24px;
+}
+
+.current-operand {
+    color: #ffffff;
+    font-size: 2.2rem;
+    font-weight: 600;
+}
+
+/* Buttons Grid Layout */
+.calculator-buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* Changed 1px to 1fr */
+    gap: 12px;
+}
+
+.btn {
+    padding: 20px;
+    font-size: 1.25rem;
+    font-weight: 500;
+    border: none;
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.08);
+    color: #fff;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn:hover {
+    background: rgba(255, 255, 255, 0.15);
+    transform: translateY(-2px);
+}
+
+.btn:active {
+    transform: translateY(0);
+}
+
+/* Special Button Variants */
+.col-span-2 {
+    grid-column: span 2;
+}
+
+.operator {
+    background: rgba(255, 159, 10, 0.15);
+    color: #ff9f0a;
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+.operator:hover {
+    background: rgba(255, 159, 10, 0.3);
+}
+
+.clear {
+    background: rgba(255, 69, 58, 0.15);
+    color: #ff453a;
+}
+
+.clear:hover {
+    background: rgba(255, 69, 58, 0.3);
+}
+
+.delete {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.equal {
+    background: #ff9f0a;
+    color: #fff;
+    font-size: 1.5rem;
+}
+
+.equal:hover {
+    background: #e08a07;
+}
